@@ -32,13 +32,14 @@ Don't ask the human to repeat anything these files already answer.
 
 ## 4. Current state (keep this section current)
 
-_Last updated: 2026-12-11_
+_Last updated: 2026-12-12_
 
 - **Phase:** pre-production. Sunil has **approved all 16 script changes** and chosen a **series of 10–15-minute episodes**.
 - **Tone over legal precision (Abhishek, 23 Oct 2026):** this is entertainment — humour, mystery and drama come first. Courtroom procedure, the heroes' rule-bending and Bollywood conventions are creative licence. Only the five liability must-fixes in section 5 are mandatory; the full legal review in `docs/legal/` is optional reference.
 - **Season-based series (Sunil, 23 Oct 2026):** Season 1 ends with Ashish convicted and Sapna escaping abroad; Season 2 is the hunt and the courtroom payoff. Draft breakdown: `planning/season-plan.md` (awaiting Sunil's approval of episode count and Season 2 route).
 - **Local AI studio reference added (11 Dec 2026):** Added zero-cost local studio architecture (`planning/local-studio-pipeline.md`), schemas (`templates/ai-studio-schemas.md`), and workflow benchmark (`docs/reference/Local_AI_Drama_Workflow_AndyLo_2026-11-30.md`) for local ComfyUI + dashboard orchestration.
 - **Git repository (11 Dec 2026):** the full project is version-controlled on `main` with `origin` at `git@github.com:abhishek2244/film-studio.git`, using the repository-local identity Abhishek Singh <vamp2244@gmail.com>.
+- **Local studio install (12 Dec 2026):** stage 1 of the ComfyUI install is under way on the home PC (AMD RX 9070 XT, 16 GB, so ROCm builds, not CUDA). Models chosen and install state: `planning/local-studio-setup.md`; resume from its "Next steps". Open: MiniMax H3 needs a paid commercial licence.
 - **Still open:** rating (U/A 16+ or A), target platform, number of episodes.
 - **Abhishek's next steps:** run the free 25-second pilot.
 - **Trailer first:** guide in `production/trailer/trailer-plan.md`; Abhishek builds it with the free tools in `planning/zero-cost-stack.md`.
@@ -55,6 +56,8 @@ _Last updated: 2026-12-11_
   - update section 4 of this file;
   - save deliverables in the right folder (see the README folder map).
 - Write in plain Markdown so any tool can read it. Don't create proprietary formats for planning notes.
+- **The project folder is the only memory (Abhishek, 12 Dec 2026).** Abhishek switches between harnesses (Claude Code, Codex, Gemini CLI, Cursor, Copilot and others) and models, so every piece of context must live in this folder, not in a tool's private memory, chat history or cloud project. Whenever you learn or decide something worth remembering (a preference, a correction, a machine detail, a tool choice, a half-finished task), write it here straight away, in the right file above, rather than waiting for the end of the session. If your harness has its own memory feature, you may also save there, but the folder copy is the source of truth and must be complete without it.
+- Unfinished work must be resumable by a different model: record what was done, what is still running or pending, and the exact next step (in the session log, or in the relevant plan file such as `planning/local-studio-setup.md`).
 
 **Documents: always use the house template**
 - Every formal document (reviews, briefs, script notes for others, budgets, schedules, shot lists, vendor or consultant briefs, pitch notes) **must** be built with the project template. Follow `templates/DOCUMENT-TEMPLATE.md`: copy `templates/docx/starter-spec.json`, fill it in, save it as `<folder>/specs/YYYY-MM-DD_<name>.json`, and build with `node templates/docx/build-doc.js <spec> <output.docx>`.

@@ -4,6 +4,10 @@ Newest first. Status is one of: **Decided**, **Proposed** (waiting on someone), 
 
 | Date | Decision | Owner | Status |
 | --- | --- | --- | --- |
+| 2026-12-12 | **The project folder is the only memory:** every fact, decision and half-finished task is written into the folder (AGENTS.md, `planning/`) so any harness or model can continue | Abhishek | Decided |
+| 2026-12-12 | Local studio on the home PC (AMD RX 9070 XT, 16 GB): ComfyUI AMD portable at `F:\ComfyUI`, installed in tested stages; record in `planning/local-studio-setup.md` | Abhishek | Decided |
+| 2026-12-12 | Model picks: MiniMax H3 (pictures + video), Fish Audio Drama 3 (voices), LongCat Avatar 1.6 (lip-sync), Stable Audio 3 (music), Qwen3-ASR (captions), SeedVR2 (sharpening). Stage 1 approved; stages 2–3 after tests | Abhishek | Proposed |
+| 2026-12-12 | MiniMax H3 outputs need a paid MiniMax commercial licence (and India's eligibility is unchecked): buy it, or switch to a free video model before release | Abhishek, Sunil | Open |
 | 2026-12-11 | Version-control the full project on `main` in `git@github.com:abhishek2244/film-studio.git`, using repository-local identity Abhishek Singh <vamp2244@gmail.com> | Abhishek | Decided |
 | 2026-10-23 | Abhishek does every step himself with AI tools (no team); budget ₹0 where possible; stack in `planning/zero-cost-stack.md` | Abhishek | Decided |
 | 2026-10-23 | **Claude is the guide, not the maker:** Claude writes plans, scripts, prompts and step-by-step instructions; the team produces images, video, audio and edits in external tools. No AI-generated media or animatics made by Claude unless explicitly asked | Abhishek | Decided |

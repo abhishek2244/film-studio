@@ -47,8 +47,10 @@ _Last updated: 2026-10-12. Mirrors `claude/project-bible.md` in the Claude Proje
 - Voice: Sarvam Bulbul v3 or ElevenLabs (designed voices, no clones of real people).
 - Music: Suno paid plan only (commercial licence, not ownership; free-plan songs are never commercial).
 - SFX: Freesound CC0. Edit: DaVinci Resolve (free).
+- **Local studio (proposed 12 Dec 2026, home PC with AMD RX 9070 XT 16 GB):** ComfyUI with MiniMax H3 (pictures + video; paid licence needed for commercial use), Fish Audio Drama 3 (voices), LongCat Avatar 1.6 (lip-sync), Stable Audio 3 Medium (music), Qwen3-ASR (captions), SeedVR2 (sharpening). Install state: `local-studio-setup.md`.
 
 ## Tool usage log
 `[Date] Tool | Purpose | Tier | Cost incurred | Result / issues`
 - 2026-10-12 LibreOffice (local) | convert .doc script to text | Free | ₹0 | OK
 - 2026-10-12 docx (Node) | build Sunil review document; house template created | Free | ₹0 | OK
+- 2026-12-12 ComfyUI portable AMD v0.48.0 + SeedVR2, Qwen3-ASR, Stable Audio 3 (local) | stage 1 studio install | Free (open weights) | ₹0 | In progress

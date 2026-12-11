@@ -1,6 +1,6 @@
 # Kachehri – The Courtroom (AI-animated film)
 
-_Last updated: 11 Dec 2026_
+_Last updated: 12 Dec 2026_
 
 The working folder for the AI-animated adaptation of Sunil (Sonny) Jhamb's courtroom-drama script *Kachehri*. It's self-contained: copy the whole `film-project` folder to the editing computer and everything moves with it.
 
@@ -17,7 +17,8 @@ The working folder for the AI-animated adaptation of Sunil (Sonny) Jhamb's court
 - **Phase:** pre-production. Sunil approved all 16 script changes and chose a **series of 10–15-minute episodes**.
 - **Now:** entertainment first. Only five liability must-fixes are mandatory (AGENTS.md section 5); the legal review in `docs/legal/` is optional reference.
 - **Season-based series:** Season 1 ends with Sapna escaping; Season 2 brings her to justice. Draft in `planning/season-plan.md`, awaiting Sunil.
-- **Still open:** episode count, Season 2 route, rating.
+- **Still open:** episode count, Season 2 route, rating, target platform, MiniMax H3 commercial licence.
+- **Local studio:** ComfyUI install under way on the home PC; see `planning/local-studio-setup.md`.
 - **Next for Abhishek:** the free 25-second pilot (`production/pilot/pilot-plan.md`).
 - **Next for Claude:** Season 1 Episode 1 script, after Sunil approves the season plan.
 
@@ -46,6 +47,8 @@ film-project/
 │   ├── season-plan.md            ← Season 1 episode breakdown + Season 2 arc
 │   ├── zero-cost-stack.md        ← free AI tools for every production step
 │   ├── session-log.md            ← dated summary of each working session
+│   ├── local-studio-pipeline.md  ← local ComfyUI studio design
+│   ├── local-studio-setup.md     ← what is installed on the home PC, and the next step
 │   ├── script-refresh-notes.md   ← full script analysis and proposed changes
 │   ├── industry-primer-and-tools.md ← pipeline, roles, tool stack, consultant checklist
 │   └── budget-and-roadmap.md     ← cost scenarios and timeline comparison

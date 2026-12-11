@@ -2,6 +2,14 @@
 
 A dated summary of each working session with Claude. Newest first.
 
+## 2026-12-12 — Local studio install (stage 1) and the project-folder-as-memory rule
+
+- **Project status review:** pre-production; all planning done, no media, script drafts or studio install yet.
+- **Abhishek asked for a local ComfyUI studio** with MiniMax H3 (pictures + video), Fish Audio Drama 3 (voices), LongCat Avatar (lip-sync), Stable Audio 3 (music), Qwen3-ASR (captions) and SeedVR2 (sharpening).
+- **Findings:** the PC has an **AMD RX 9070 XT (16 GB)**, 31 GB RAM, and only 19 GB free on C:, so everything goes on F:. All six models have open weights, but most are tested only on NVIDIA. **MiniMax H3 needs a paid licence for commercial use**: open decision.
+- **Plan:** install in three stages and test each on the AMD card. Abhishek approved stage 1 (ComfyUI AMD v0.48.0, SeedVR2 3B int8, Qwen3-ASR 1.7B, Stable Audio 3 Medium). Downloads were in progress at the end of this entry. Full record and the next steps: `planning/local-studio-setup.md`.
+- **New standing rule (Abhishek):** all context and memory live in this folder so any harness or model can continue; added to `AGENTS.md` section 5.
+
 ## 2026-12-11 — Git repository and GitHub sync
 
 - Initialised the project as a Git repository on `main`, with repository-local identity **Abhishek Singh <vamp2244@gmail.com>**.
