@@ -5,7 +5,7 @@ A dated summary of each working session with Claude. Newest first.
 ## 2026-12-11 — Git repository and GitHub sync
 
 - Initialised the project as a Git repository on `main`, with repository-local identity **Abhishek Singh <vamp2244@gmail.com>**.
-- Configured `origin` as `git@github.com:abhishek2244/film-studio.git` and prepared the full project for its initial commit and push.
+- Configured `origin` as `git@github.com:abhishek2244/film-studio.git`; committed and pushed the full project to `main` (initial commit `ffc853f`).
 - Pre-commit checks found no files over 50 MB or high-confidence credential patterns. No passwords or API keys are stored in the project.
 
 ## 2026-10-23 — Zero-cost tool stack
