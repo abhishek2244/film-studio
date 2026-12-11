@@ -1,0 +1,677 @@
+{
+  "meta": {
+    "eyebrow": "Proposed script changes · For review",
+    "title": "Kachehri",
+    "subtitle": "The Courtroom",
+    "tagline": "Updating the 2006–07 script for India in 2026 and for AI animation",
+    "docType": "Script review",
+    "docTitle": "Kachehri — Proposed Script Changes for Review",
+    "author": "Abhishek",
+    "confidentiality": "Confidential draft",
+    "details": [
+      [
+        "Prepared for",
+        "Sunil (Sonny) Jhamb — writer, producer, director, editor"
+      ],
+      [
+        "Prepared by",
+        "Abhishek — AI and technology lead"
+      ],
+      [
+        "Date",
+        "12 October 2026"
+      ],
+      [
+        "Status",
+        "Draft for your review. Nothing changes until you approve it."
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "type": "section",
+      "eyebrow": "Section 1",
+      "title": "How to review this document",
+      "intro": "The story, the characters and the twist stay yours. Everything here is a suggestion for you to approve, change or reject. Where a change touches your dialogue, the original line is quoted so you can compare directly."
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "**Section 2** lists 16 changes. Each shows the current script beside the proposal, with a reason. Tick a box and add notes.",
+        "**Section 3** has four decisions only you can make. They shape the rewrite more than anything else.",
+        "**Appendix** maps the old IPC sections to the new BNS ones."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "You can write on a printout, or use Word's comments and track changes. Once you've reviewed it, the opening 10 minutes will be rewritten in screenplay format for your approval before anything else is touched."
+    },
+    {
+      "type": "heading",
+      "text": "What stays exactly as you wrote it"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "**The premise.** Two undefeated best friends forced onto opposite sides of one case.",
+        "**Arjun's introduction.** He dozes off in court, then wins on NDPS Section 50.",
+        "**The two-layer twist.** Ashish seems to have hired a killer for Sapna; then Sapna turns out to have used Arjun all along. \"Freedom, Arjun\" is the strongest scene in the script.",
+        "**The courtroom realism.** Every objection has a real legal reason. That remains the film's biggest differentiator.",
+        "**The texture.** Rathi's Haryanvi one-liners, the hallway walk-and-talks, the 12:34 \"perfect time\" motif and Delhi in winter."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "The changes at a glance"
+    },
+    {
+      "type": "checklistTable",
+      "columns": [
+        "#",
+        "Scene or area",
+        "Group"
+      ],
+      "widths": [
+        0.07,
+        0.37,
+        0.2,
+        0.36
+      ],
+      "rows": [
+        [
+          "1",
+          "All legal citations",
+          "Essential"
+        ],
+        [
+          "2",
+          "Sidharth's Simran–Raj case",
+          "Essential"
+        ],
+        [
+          "3",
+          "Arjun confronts Sapna",
+          "Essential"
+        ],
+        [
+          "4",
+          "The privilege rule in the climax",
+          "Essential"
+        ],
+        [
+          "5",
+          "Arjun's methods in the final act",
+          "Essential"
+        ],
+        [
+          "6",
+          "Female foeticide charge",
+          "Essential"
+        ],
+        [
+          "7",
+          "Witness oath (opening)",
+          "World refresh"
+        ],
+        [
+          "8",
+          "Prank calls (Patel, Shrinivasan)",
+          "World refresh"
+        ],
+        [
+          "9",
+          "\"Amitabh Bachchan\" prank on Ruby",
+          "World refresh"
+        ],
+        [
+          "10",
+          "Club meet-cute",
+          "World refresh"
+        ],
+        [
+          "11",
+          "Delhi winter",
+          "World refresh"
+        ],
+        [
+          "12",
+          "Media and investigation",
+          "World refresh"
+        ],
+        [
+          "13",
+          "Intimate flashback (Ashish and Alka)",
+          "Production"
+        ],
+        [
+          "14",
+          "Song in the club",
+          "Production"
+        ],
+        [
+          "15",
+          "Dialogue staging",
+          "Production"
+        ],
+        [
+          "16",
+          "Small dated details",
+          "Production"
+        ]
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 2",
+      "title": "Proposed changes"
+    },
+    {
+      "type": "heading",
+      "text": "Essential changes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Needed for the film to be accurate and releasable in 2026.",
+      "muted": true
+    },
+    {
+      "type": "card",
+      "number": 1,
+      "title": "All legal citations",
+      "tag": "Essential",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "IPC sections are cited throughout (IPC 90, 375, 376 and others). Arjun calls them \"meri talvaar\".",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Re-cite every IPC section under the Bharatiya Nyaya Sanhita (BNS), CrPC under BNSS and the Evidence Act under BSA. A practising criminal lawyer vets every citation.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "The old codes were replaced on 1 July 2024. Outdated sections would undercut the film's realism, which is its USP. Arjun can even joke that his \"talvaar\" got renamed."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 2,
+      "title": "Sidharth's Simran–Raj case",
+      "tag": "Essential",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Sidharth threatens Raj with jail and forces him to marry Simran by the weekend. Raj's mother gives Simran her bangles as \"shaadi ka shagun\".",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Sidharth wins the case in court under BNS §69 (sex on a false promise of marriage). The mother's bangles become her apology to Simran, not a wedding gift.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "Settling a rape case through marriage reads as regressive today. Courts have criticised it, and audiences would turn on Sidharth."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 3,
+      "title": "Arjun confronts Sapna",
+      "tag": "Essential",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Arjun kicks the door in, slaps Sapna twice and grabs her by the neck while accusing her.",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Remove the slaps and the choking. Arjun lays out the evidence quietly and coldly.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "A hero assaulting a woman will lose the audience and invite rating and platform trouble. Quiet menace is scarier."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 4,
+      "title": "The privilege rule in the climax",
+      "tag": "Essential",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Sapna taunts Arjun that he can't go to the police because he's bound by the \"attorney-client relationship\".",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Fix the legal basis. Options are set out in Section 3, Decision 1.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "Sapna is not Arjun's client (Ashish is), so her confession isn't privileged. Any lawyer in the audience will spot it, and the ending depends on it."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 5,
+      "title": "Arjun's methods in the final act",
+      "tag": "Essential",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Arjun pays a cyclist to file a false complaint, \"produces/fabricates\" evidence against Sapna, and threatens Dr. Sameer with the abortion file.",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Either own the grey area (Sidharth discovers what Arjun did, and the last scene carries that weight) or replace it with clean, clever lawyering.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "Right now the message \"Nobody is above the law\" contradicts what the hero does."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 6,
+      "title": "Female foeticide charge",
+      "tag": "Essential",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Arjun: \"Indian Penal Code ki dhara 311 ke antargat kisi bhi female child ko abort karna kanoonan jurm hai.\"",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Cite the PCPNDT Act 1994 plus the BNS provisions on causing miscarriage.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "\"311\" was incorrect even under the old IPC."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "World refresh changes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Brings the setting and humour up to date.",
+      "muted": true
+    },
+    {
+      "type": "card",
+      "number": 7,
+      "title": "Witness oath (opening)",
+      "tag": "World refresh",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "A hand on the Gita: \"Main Gita pe haath rakhkar yeh kasam khata hoon…\"",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Use the actual oath: \"Main Ishwar ke naam par shapath leta hoon ki jo kuch kahunga, sach kahunga…\"",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "Indian courts dropped holy-book oaths with the Oaths Act 1969. Getting it right fits the film's realism."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 8,
+      "title": "Prank calls (Patel, Shrinivasan)",
+      "tag": "World refresh",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Arjun pranks Patel in a Gujarati accent (the \"Lugai\" joke). Sidharth pranks Shrinivasan as Veeru, an \"aiyyo Rama\" South Indian caricature.",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "The pranks target situations, not communities. Or the two friends prank each other.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "Regional accent caricatures now draw real backlash."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 9,
+      "title": "\"Amitabh Bachchan\" prank on Ruby",
+      "tag": "World refresh",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Arjun calls Ruby pretending to be Amitabh Bachchan from \"Kaun Banega Roadpati\" (script note: change to SRK).",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Invent a quiz show and a host.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "Imitating a real star's voice is a legal risk in an AI film because of personality rights."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 10,
+      "title": "Club meet-cute",
+      "tag": "World refresh",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Stags aren't allowed on the dance floor, so Arjun tells Neelam that Sidharth \"doesn't have much time left\". Ruby is mostly rude.",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Keep the scene, but Ruby sees through the con and wins the exchange.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "Gives Ruby a spine and freshens a dated gag."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 11,
+      "title": "Delhi winter",
+      "tag": "World refresh",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Soft sunlight by day, fog falling at night.",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Make it smog: AQI boards, masks, haze inside the courtroom. Smog becomes the metaphor for a case where nobody can see clearly.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "It's what Delhi winter looks like now, and it gives the film a signature visual."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 12,
+      "title": "Media and investigation",
+      "tag": "World refresh",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Media is a TV reporter on the court steps. The investigation relies on police questioning, informers and a red-bike sighting.",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Add a social-media \"media trial\" (hashtags, YouTube legal channels, memes of Arjun vs Sidharth). Bring in CCTV, phone records and dashcam or FASTag data. The headlight-glass clue stays but gets digital backup.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "A 2026 murder case without phones and CCTV would feel unreal."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Production changes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Makes the script work as an AI-animated film.",
+      "muted": true
+    },
+    {
+      "type": "card",
+      "number": 13,
+      "title": "Intimate flashback (Ashish and Alka)",
+      "tag": "Production",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Wet silk shirt, strawberries and champagne, \"erotic movements\". Ashish ties Alka's hands with his bathrobe belt.",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Imply it: rain, the mirror reflection, the lightning cut. Drop the explicit details.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "In animation, explicit scenes tip into cringe and push the rating to A."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 14,
+      "title": "Song in the club",
+      "tag": "Production",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "\"Item song\": Arjun and Sidharth take over the dance floor.",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Replace with a stylised music montage.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "Dance and physical action are where AI animation fails most."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 15,
+      "title": "Dialogue staging",
+      "tag": "Production",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Long courtroom arguments and monologues, mostly played on camera (for example Sapna's confession).",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Stage long speeches with wide shots, over-the-shoulder angles, reaction shots and voice-over, so only about 20–30% of lines show a talking mouth.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "AI lip-sync in Hindi is still weak. Courtroom scenes suit this staging naturally."
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "number": 16,
+      "title": "Small dated details",
+      "tag": "Production",
+      "rows": [
+        {
+          "label": "Current script",
+          "text": "Patel's car ad in the newspaper classifieds; a typist on stamp paper outside court; fear of the Times of India front page.",
+          "style": "before"
+        },
+        {
+          "label": "Proposed",
+          "text": "Classifieds become OLX or Instagram. The typewriter stays as a nostalgic touch next to e-filing and live-streamed hearings.",
+          "style": "after"
+        },
+        {
+          "label": "Why",
+          "text": "Keeps the world current without losing character."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 3",
+      "title": "Decisions only you can make"
+    },
+    {
+      "type": "decision",
+      "number": 1,
+      "title": "How should the climax work?",
+      "intro": "The ending relies on Arjun being bound by client privilege, but his client is Ashish, not Sapna.",
+      "options": [
+        [
+          "Option A — Sapna becomes a client too.",
+          "She formally engages Arjun for herself at the coffee-shop meeting. The legal bind becomes real and the ending stays close to the original."
+        ],
+        [
+          "Option B — He knows, but can't prove it.",
+          "Arjun is free to go to the police but has no admissible evidence, and acting would sink his own client. More suspense, fewer legal explanations."
+        ]
+      ]
+    },
+    {
+      "type": "decision",
+      "number": 2,
+      "title": "Target rating",
+      "intro": "This sets how far the violence and intimacy can go on screen.",
+      "options": [
+        [
+          "U/A 16+",
+          "Wider OTT and YouTube reach. Violence and intimacy stay off-screen."
+        ],
+        [
+          "A",
+          "Darker, closer to the 2007 draft, narrower reach."
+        ]
+      ]
+    },
+    {
+      "type": "decision",
+      "number": 3,
+      "title": "Format",
+      "intro": "Both work with the AI production route.",
+      "options": [
+        [
+          "Feature, about 90 minutes",
+          "Shorter than a typical Hindi film, which keeps production time and cost in check."
+        ],
+        [
+          "Series, about 8 episodes of 12–15 minutes",
+          "The script has natural episode breaks. We can release, learn and improve as we go."
+        ]
+      ]
+    },
+    {
+      "type": "decision",
+      "number": 4,
+      "title": "How does the final trial end?",
+      "intro": "The pages after the Sapna–Sameer reveal are marked \"SCENE IN PROCESS\". How do you see Arjun nailing Sapna, and what does the court do with Ashish? A few lines of your intent are enough to start."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Appendix",
+      "title": "Legal reference",
+      "intro": "The main sections used in the script and their equivalents from 1 July 2024. A practising criminal lawyer should confirm each one before the dialogue is locked."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Used in the script",
+        "Old law",
+        "New law"
+      ],
+      "widths": [
+        0.33,
+        0.27,
+        0.4
+      ],
+      "rows": [
+        [
+          "Murder of Alka",
+          "IPC §302",
+          "BNS §103"
+        ],
+        [
+          "Rape (Simran case; post-mortem finding)",
+          "IPC §375, §376",
+          "BNS §63, §64"
+        ],
+        [
+          "Consent under fear or misconception",
+          "IPC §90",
+          "BNS §28"
+        ],
+        [
+          "Sex on a false promise of marriage",
+          "No specific section (argued via §90)",
+          "BNS §69, a new standalone offence"
+        ],
+        [
+          "Advocate–client privilege",
+          "Evidence Act §126",
+          "BSA §132"
+        ],
+        [
+          "Personal search rights (Mario's case)",
+          "NDPS Act §50",
+          "Unchanged. The accused must be told of the right to be searched before a gazetted officer or magistrate."
+        ],
+        [
+          "Sex-selective abortion",
+          "Cited as \"IPC 311\" (incorrect)",
+          "PCPNDT Act 1994, plus BNS provisions on causing miscarriage"
+        ],
+        [
+          "Witness oath",
+          "Oaths Act 1969",
+          "Unchanged. No holy books."
+        ]
+      ],
+      "zebra": true,
+      "boldLastColumn": true,
+      "mutedColumns": [
+        1
+      ]
+    },
+    {
+      "type": "sources",
+      "text": "Sources: LiveLaw explainer on BNS §69; Supreme Court Observer summary of In Re: Summoning Advocates (2025) on BSA §132. This is not legal advice."
+    }
+  ]
+}

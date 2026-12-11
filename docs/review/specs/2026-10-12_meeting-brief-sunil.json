@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "eyebrow": "Meeting brief · Discussion with Sunil",
+    "title": "Kachehri",
+    "subtitle": "The Courtroom",
+    "tagline": "The original story in brief, the proposed changes, and what we need Sunil to decide",
+    "docType": "Meeting brief",
+    "docTitle": "Kachehri — Meeting brief for discussion with Sunil",
+    "author": "Abhishek",
+    "confidentiality": "Internal",
+    "details": [
+      [
+        "Meeting",
+        "Abhishek with Sunil (Sonny) Jhamb, 30–60 minutes"
+      ],
+      [
+        "Prepared by",
+        "Abhishek — AI and technology lead"
+      ],
+      [
+        "Date",
+        "12 October 2026"
+      ],
+      [
+        "Companion",
+        "Kachehri_Script_Review_for_Sunil.docx (full detail, tick boxes)"
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "type": "section",
+      "eyebrow": "Section 1",
+      "title": "Suggested agenda (45 minutes)"
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Time",
+        "Topic",
+        "Goal"
+      ],
+      "widths": [
+        0.14,
+        0.43,
+        0.43
+      ],
+      "rows": [
+        [
+          "5 min",
+          "What we keep, and why the refresh",
+          "Sunil hears that the story and twist stay his"
+        ],
+        [
+          "15 min",
+          "The six essential changes",
+          "Agreement on the must-fix items"
+        ],
+        [
+          "10 min",
+          "World refresh and AI-production changes",
+          "Quick yes/no on rows 7–16"
+        ],
+        [
+          "10 min",
+          "The four big decisions",
+          "A decision, or a date to decide"
+        ],
+        [
+          "5 min",
+          "Next steps",
+          "Who does what by when"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "**How to open:** \"Your story still works — the premise, the twist, the courtroom realism. Most changes protect it from things a 2026 audience or a platform would reject, and the law itself changed in 2024.\""
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 2",
+      "title": "The original script in brief",
+      "intro": "**Logline:** Two best friends and undefeated Delhi lawyers face each other for the first time in a murder trial. The defender learns that the woman who hired him is the real killer, and that she chose him because she knew he would bend.",
+      "newPage": false
+    },
+    {
+      "type": "heading",
+      "text": "Act 1 — the setup (mostly comedy)"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "**Cold open:** a rainy night at Ashish Kothari's guesthouse. Police, an ambulance, a knife on the floor, a woman's hands tied to the bed, a man in a bathrobe slumped against the wall.",
+        "**Arjun (defence)** dozes off in court, then frees a drug-peddler client on NDPS Section 50. **Sidharth (prosecution)** pressures Raj into marrying Simran, whom he got pregnant on a false promise of marriage.",
+        "**Club night:** Arjun cons Neelam (a doctor) into dancing with Sidharth; Ruby (a fashion designer) pairs off with Arjun. Two couples form.",
+        "**The victim:** Alka Chawla, Ashish's secretary and lover. Inspector Rathi questions her husband Parveen and her mother, who mentions a stalker on a red motorbike with a black helmet.",
+        "**The hook:** Sapna, Arjun's college love who married Ashish, asks Arjun to defend her husband. Sidharth is assigned to prosecute. Phone pranks and banter, then interval at the first hearing."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Act 2 — the trial"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "Post-mortem says Alka was raped; Arjun shows her silk shirt came off untorn, so it was consensual. **Ashish's version:** they made love, he tied her hands as a game and showered, and found her dead when he came out.",
+        "In jail, Ashish begs Sapna for support, then smirks when she leaves. A **flashback** shows Arjun and Sapna's love, broken when her father's \"heart attack\" pushed her into marrying Ashish.",
+        "**Witnesses:** Roshan Bajaj (Ashish is arrogant and slaps staff); Parveen (₹30 lakh in debt, a ₹20 lakh policy on Alka's life) — Arjun points suspicion at him; Sumit, an office colleague, tells police Alka was pressuring Ashish for money; the red-bike stalker turns out to be Nadeem, hired by Parveen to follow Alka, who made the anonymous call to the police.",
+        "Sidharth puts **Sapna on the stand** and exposes Ashish's abuse, using what Sapna's mother told him. The friends clash in the hallway.",
+        "Sidharth produces **Jeevan Nagre**, a contract killer, with photos proving Ashish met him. In jail Ashish confesses: the contract was on **Sapna**, not Alka."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Act 3 — the truth"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "At the guesthouse Arjun proves the shower drowns out every sound, so Ashish could not have heard the murder. Behind the house he finds headlight glass from the car that hit witness Nadeem's bike. It matches **Sapna's car**.",
+        "Arjun photographs Sapna with Dr. Sameer and confronts her. She says Ashish beat her and killed their unborn child, and that she meant to kill Ashish, not Alka. Arjun, heartbroken, quietly feeds Sidharth the evidence (Ashish's award knife set) and stops fighting. **Arjun loses his first case.**",
+        "Ashish attempts suicide and reveals he is **infertile** and never hit Sapna. Sapna drops the act: \"Freedom, Arjun.\" Her father never had a heart attack; she chose Ashish for money and used Arjun. She hands him a cheque and leaves for the airport.",
+        "Arjun gets her stopped at the airport with a staged complaint, has her passport seized and re-opens the case. Neelam gives him a file on Dr. Sameer's illegal sex-selective abortion, which he uses as leverage.",
+        "**Unwritten (\"SCENE IN PROCESS\"):** the final trial. Intended outcome: Ashish freed, Sapna punished. Message: \"Nobody is above the law.\""
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 3",
+      "title": "Proposed changes at a glance",
+      "intro": "Sixteen changes in three groups. Full before/after wording is in the review document.",
+      "newPage": false
+    },
+    {
+      "type": "heading",
+      "text": "Essential — needed for 2026 (discuss these properly)"
+    },
+    {
+      "type": "table",
+      "columns": [
+        "#",
+        "Change",
+        "One-line reason"
+      ],
+      "widths": [
+        0.06,
+        0.5,
+        0.44
+      ],
+      "rows": [
+        [
+          "1",
+          "Re-cite all law under BNS / BNSS / BSA; a criminal lawyer vets it",
+          "IPC, CrPC and the Evidence Act were replaced on 1 July 2024"
+        ],
+        [
+          "2",
+          "Sidharth wins the Simran case in court (BNS §69), not by forcing a marriage",
+          "Marriage-as-settlement now reads as regressive"
+        ],
+        [
+          "3",
+          "No slaps or choking when Arjun confronts Sapna; cold and quiet instead",
+          "A hero hitting a woman loses the audience and the rating"
+        ],
+        [
+          "4",
+          "Fix the privilege logic in the climax",
+          "Sapna isn't Arjun's client, so her confession isn't privileged"
+        ],
+        [
+          "5",
+          "Own or replace Arjun's illegal tactics (fake complaint, fabricated evidence, blackmail)",
+          "They contradict \"Nobody is above the law\""
+        ],
+        [
+          "6",
+          "Replace \"IPC 311\" with the PCPNDT Act plus BNS provisions",
+          "\"311\" was wrong even under the old IPC"
+        ]
+      ],
+      "zebra": true
+    },
+    {
+      "type": "heading",
+      "text": "World refresh — quick yes/no"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "**7** Real court oath (no Gita) · **8** Prank calls without regional caricatures · **9** Invented quiz-show host instead of Amitabh Bachchan",
+        "**10** Ruby sees through Arjun's club con · **11** Fog becomes **smog** (AQI, masks, courtroom haze) as the film's signature look · **12** Social-media \"media trial\" plus CCTV, phone records and dashcam data"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "AI production — quick yes/no"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "**13** Imply the intimate flashback (rain, mirror, lightning) · **14** Replace the club song-and-dance with a stylised montage",
+        "**15** Stage long speeches with wide shots, reactions and voice-over (Hindi lip-sync is AI's weakest area) · **16** Update small details (OLX instead of classifieds; keep the typist next to e-filing)"
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 4",
+      "title": "Four decisions only Sunil can make",
+      "newPage": false
+    },
+    {
+      "type": "decision",
+      "number": 1,
+      "title": "Climax",
+      "intro": "",
+      "options": [
+        [
+          "A — Sapna as co-client.",
+          "She formally hires Arjun too, so the legal bind is real. Closest to the original."
+        ],
+        [
+          "B — He knows but can't prove it.",
+          "Arjun could go to the police but has no admissible evidence, and acting would sink his own client. More suspense."
+        ]
+      ],
+      "noteLines": 1
+    },
+    {
+      "type": "decision",
+      "number": 2,
+      "title": "Rating",
+      "intro": "",
+      "options": [
+        [
+          "U/A 16+",
+          "Wider OTT and YouTube reach; violence and intimacy off-screen."
+        ],
+        [
+          "A",
+          "Darker, closer to the 2007 draft."
+        ]
+      ],
+      "noteLines": 1
+    },
+    {
+      "type": "decision",
+      "number": 3,
+      "title": "Format",
+      "intro": "",
+      "options": [
+        [
+          "~90-minute feature",
+          "One release; shorter than a typical Hindi film to keep AI production manageable."
+        ],
+        [
+          "~8 episodes of 12–15 minutes",
+          "Release, learn and improve as we go; the script breaks naturally."
+        ]
+      ],
+      "noteLines": 1
+    },
+    {
+      "type": "decision",
+      "number": 4,
+      "title": "The ending",
+      "intro": "How does Arjun prove Sapna's guilt in the final trial, and what happens to Ashish, Dr. Sameer and the Arjun–Sidharth friendship?",
+      "noteLines": 2
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 5",
+      "title": "Production context and next steps",
+      "newPage": false
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "**Approach:** AI-first animation with as few actors and artists as possible. Sunil directs and edits; Abhishek runs the AI pipeline; a criminal lawyer reviews the script.",
+        "**Proposed look:** \"Delhi Noir\" — a painterly 2D graphic-novel style with a smog palette. It reads as adult and hides AI imperfections.",
+        "**Proof first:** a free 25-second pilot of the opening (rain-night crime scene → smoggy Delhi dawn → courtroom oath) to test the look and workflow before any spend.",
+        "**Rights:** Sunil holds the script. We should agree in writing who owns the AI outputs, prompts and character files, and how Abhishek is credited."
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Next step",
+        "Owner",
+        "When"
+      ],
+      "widths": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "rows": [
+        [
+          "Mark Approve / Discuss / Reject on the review document",
+          "Sunil",
+          "Agree a date"
+        ],
+        [
+          "Decide climax, rating, format; sketch the ending",
+          "Sunil",
+          "Agree a date"
+        ],
+        [
+          "Run the free 25-second pilot and share frames",
+          "Abhishek",
+          "1–2 weeks"
+        ],
+        [
+          "Rewrite the opening 10 minutes in screenplay format",
+          "Claude (after approval)",
+          "After Sunil's sign-off"
+        ],
+        [
+          "Draft the ownership and credit note",
+          "Abhishek",
+          "Before serious asset work"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "eyebrow": "Document type · Purpose",
+    "title": "Kachehri",
+    "subtitle": "The Courtroom",
+    "tagline": "One line saying what this document is for",
+    "docType": "Document type",
+    "docTitle": "Kachehri — Document title",
+    "author": "Abhishek",
+    "confidentiality": "Confidential draft",
+    "details": [
+      ["Prepared for", "Name — role"],
+      ["Prepared by", "Name — role"],
+      ["Date", "DD Month YYYY"],
+      ["Status", "Draft for review"]
+    ]
+  },
+  "blocks": [
+    { "type": "section", "eyebrow": "Section 1", "title": "Section title", "intro": "Lead sentence: the point of this section, stated first. Inline **bold** and *italic* are supported." },
+    { "type": "bullets", "items": ["**Lead words.** The rest of the point.", "**Another point.** Short and specific."] },
+    { "type": "heading", "text": "Sub-heading" },
+    { "type": "paragraph", "text": "Body paragraph. Keep sentences short." },
+    { "type": "callout", "text": "**Note:** an important caveat or decision to highlight." },
+    { "type": "table", "columns": ["Item", "Detail", "Owner"], "widths": [0.3, 0.5, 0.2], "rows": [["Row one", "Detail", "Name"], ["Row two", "Detail", "Name"]], "zebra": true },
+    { "type": "checklistTable", "columns": ["#", "Item", "Group"], "widths": [0.07, 0.37, 0.2, 0.36], "rows": [["1", "Item to approve", "Group"]] },
+    { "type": "section", "eyebrow": "Section 2", "title": "Items for review" },
+    { "type": "card", "number": 1, "title": "Item title", "tag": "Group",
+      "rows": [
+        { "label": "Current", "text": "What exists today (shaded, italic).", "style": "before" },
+        { "label": "Proposed", "text": "What we propose instead.", "style": "after" },
+        { "label": "Why", "text": "The reason in one or two sentences." }
+      ],
+      "decision": ["Approve", "Discuss", "Reject"], "notes": true },
+    { "type": "section", "eyebrow": "Section 3", "title": "Decisions" },
+    { "type": "decision", "number": 1, "title": "Question to decide", "intro": "Context in one sentence.", "options": [["Option A", "What it means."], ["Option B", "What it means."]], "noteLines": 2 },
+    { "type": "section", "eyebrow": "Appendix", "title": "Reference" },
+    { "type": "table", "columns": ["Term", "Meaning"], "rows": [["Term", "Meaning"]], "zebra": true },
+    { "type": "sources", "text": "Sources: list the pages or documents used, with dates." }
+  ]
+}

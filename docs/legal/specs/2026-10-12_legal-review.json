@@ -1,0 +1,1034 @@
+{
+  "meta": {
+    "eyebrow": "Legal review · Script vetting opinion",
+    "title": "Kachehri",
+    "subtitle": "The Courtroom",
+    "tagline": "Legal accuracy, liability and compliance review of the script for the 2026 series",
+    "docType": "Legal review",
+    "docTitle": "Kachehri — Legal review of the script",
+    "author": "Abhishek",
+    "confidentiality": "Privileged & confidential draft",
+    "details": [
+      [
+        "Prepared for",
+        "Abhishek (AI and technology lead) and Sunil (Sonny) Jhamb (writer, producer, director)"
+      ],
+      [
+        "Reviewed as",
+        "\"Senior Advocate Raghav Malhotra\" — an AI legal persona, not an enrolled advocate"
+      ],
+      [
+        "Date",
+        "12 October 2026"
+      ],
+      [
+        "Status",
+        "Draft opinion. General legal information only; an enrolled criminal-law advocate must vet the final dialogue."
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "type": "section",
+      "eyebrow": "Section 1",
+      "title": "Opinion in brief"
+    },
+    {
+      "type": "paragraph",
+      "text": "I have read the full script, the synopsis and the 16 approved changes. My view, in three lines: **the story is legally workable and the courtroom spine is strong, but as written the hero commits at least five offences and two serious breaches of professional ethics, the trial procedure follows Bollywood rather than a Delhi Sessions Court, and the climax rests on a misreading of privilege.** Every one of these is fixable, and several fixes make the drama better, not weaker."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Area",
+        "Findings",
+        "Risk"
+      ],
+      "widths": [
+        0.34,
+        0.46,
+        0.2
+      ],
+      "rows": [
+        [
+          "Statutes and section numbers",
+          "IPC/CrPC/Evidence Act throughout; two sections wrong even under old law",
+          "High (accuracy is the USP)"
+        ],
+        [
+          "Trial procedure and courtroom craft",
+          "Gavel, \"My Lord\" in a trial court, holy-book oath, accused as a witness, surprise evidence, judge-assigned prosecutor",
+          "Medium"
+        ],
+        [
+          "Conduct of Arjun and Sidharth",
+          "Evidence removed from a scene, client sabotaged, false complaint engineered, blackmail, prosecutor knowingly using tainted evidence",
+          "High (story and message)"
+        ],
+        [
+          "Climax and ending",
+          "Privilege misapplied; ending skips the actual legal route; Ashish's own crime ignored",
+          "High"
+        ],
+        [
+          "Third-party and content liability",
+          "Real hospitals tied to crimes; rape-victim identity; film dialogue and star imitation; tobacco depiction; AI labelling",
+          "Medium–High"
+        ]
+      ],
+      "zebra": true
+    },
+    {
+      "type": "callout",
+      "text": "**Which law applies.** The series is set in the present day, so the **Bharatiya Nyaya Sanhita (BNS), Bharatiya Nagarik Suraksha Sanhita (BNSS) and Bharatiya Sakshya Adhiniyam (BSA)** govern, all in force from 1 July 2024. If you ever date the murder before that day, the old IPC/CrPC/Evidence Act would govern the offence. Keep the story in the present and use the new codes only."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 2",
+      "title": "How a murder case really runs in Delhi",
+      "intro": "The script compresses this heavily, which is fine for drama, but the beats should exist in the right order so that a lawyer watching does not wince."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "#",
+        "Stage",
+        "What happens",
+        "Law"
+      ],
+      "widths": [
+        0.07,
+        0.19,
+        0.49,
+        0.25
+      ],
+      "rows": [
+        [
+          "1",
+          "FIR and arrest",
+          "Anonymous call (Nadeem), FIR registered, Ashish arrested at the scene",
+          "BNSS 173 (FIR)"
+        ],
+        [
+          "2",
+          "Remand",
+          "Produced before a Magistrate within 24 hours; police or judicial custody",
+          "BNSS 187"
+        ],
+        [
+          "3",
+          "Investigation",
+          "Witness statements, post-mortem, FSL on knife and blood, CDRs, CCTV; search and seizure now audio-video recorded",
+          "BNSS 180, 105"
+        ],
+        [
+          "4",
+          "Chargesheet",
+          "Police report within 90 days for murder, or the accused gets default bail",
+          "BNSS 193, 187"
+        ],
+        [
+          "5",
+          "Committal",
+          "Magistrate commits the case to the Court of Session (murder is triable only there)",
+          "BNSS 232"
+        ],
+        [
+          "6",
+          "Charge",
+          "Sessions Judge frames charge under BNS 103",
+          "BNSS 251"
+        ],
+        [
+          "7",
+          "Prosecution evidence",
+          "Public Prosecutor examines witnesses (Rathi, doctor, Jeevan, Sapna); defence cross-examines",
+          "BNSS 308"
+        ],
+        [
+          "8",
+          "Accused's statement",
+          "Judge puts incriminating evidence to Ashish; not on oath",
+          "BNSS 351"
+        ],
+        [
+          "9",
+          "Defence evidence",
+          "Defence witnesses (Nadeem, recalled Rathi); Ashish may testify on oath only on his written request",
+          "Old CrPC 315 (BNSS 353 — verify)"
+        ],
+        [
+          "10",
+          "Arguments and judgment",
+          "Final arguments, judgment on a later date; murder carries death or life imprisonment",
+          "BNS 103"
+        ],
+        [
+          "11",
+          "Appeal",
+          "Ashish's appeal against conviction lies to the Delhi High Court, which can take additional evidence",
+          "BNSS 415, 432"
+        ]
+      ],
+      "zebra": true
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "**Bail** in murder is discretionary with the Sessions Court or High Court (BNSS 483); refusal at the first hearing is realistic.",
+        "**The prosecutor is not assigned by the judge.** Public Prosecutors are appointed by the State and work under the Directorate of Prosecution (old CrPC 24/25A; BNSS equivalents — verify). Change \"Judge ne prosecution mujhe diya\" to \"Mujhe is case ka Public Prosecutor appoint kiya gaya hai.\"",
+        "**Episode fit:** these stages map naturally onto a 10–15-minute series; the committal, charge and judgment dates make strong episode-ending beats."
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 3",
+      "title": "Scene-by-scene findings",
+      "intro": "Each card shows the script as written, the legal problem, and a fix that keeps the drama. Tick a box for each so Sunil and you can agree the changes."
+    },
+    {
+      "type": "card",
+      "number": 1,
+      "title": "Courtroom conventions (whole script)",
+      "tag": "Accuracy",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Judge strikes a mallet and says \"Order! Order!\"; lawyers say \"My lord\"; witnesses swear on the Gita; Ashish stands in an \"opposite witness stand\"; exhibits called \"Exhibit-H\".",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Indian courts do not use gavels. In a Sessions Court counsel address the judge as \"Sir\" or \"Your Honour\" (\"My Lord\" is High Court and Supreme Court usage). Oaths are taken in the name of God or by affirmation with no holy book. The accused stands in the dock. Exhibits are marked like \"Ex. PW-3/A\"."
+        },
+        {
+          "label": "Fix",
+          "text": "Replace the gavel with the judge tapping a pen or the reader calling the next matter; use \"Sir/Your Honour\"; use \"Main Ishwar ke naam par shapath leta hoon…\"; put Ashish in the dock. **Pilot shot 9 must lose its gavel** — use the thud of a court file or a stamp instead.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "Oaths Act 1969; Bar and court convention."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 2,
+      "title": "Arjun's NDPS win (Mario's case)",
+      "tag": "Accuracy",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Arjun argues that under NDPS s.50 police can search only in a Magistrate's presence, and asks the court to \"drop all charges\" on the spot. 250 g charas, two 25 g samples sent to the lab.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Section 50 gives the person a **right to be informed** that he may be searched before a Gazetted Officer or Magistrate; it applies to a personal search (a pocket counts). Non-compliance vitiates the recovery from the person (Constitution Bench in *State of Punjab v. Baldev Singh*, 1999; *Vijaysinh Chandubha Jadeja*, 2011), but the court acquits in its judgment — it does not \"drop charges\" mid-hearing. Sampling is now done under s.52A before a Magistrate. The name \"Mario D'Souza\" as the drug peddler is a community stereotype."
+        },
+        {
+          "label": "Fix",
+          "text": "Arjun: \"Kya aapne mere client ko bataya tha ki unhe Gazetted Officer ya Magistrate ke saamne talashi ka adhikar hai?\" End the scene with the judge reserving judgment and a later acquittal title card. Rename the accused (no community marker).",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "NDPS Act ss.20, 50, 52A."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 3,
+      "title": "Sidharth and the Simran case",
+      "tag": "High risk",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Pre-FIR meeting in the prosecutor's office; Sidharth threatens to route the case to \"Judge Verma's court\" and keep Raj in jail \"till he rots\", forcing a marriage. (Approved change: Sidharth wins in court under BNS §69.)",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "A rape offence cannot be compromised, and the Supreme Court has condemned marriage-as-settlement (*State of M.P. v. Madanlal*, 2015). A Public Prosecutor does not negotiate with an accused before an FIR, cannot choose the judge, and threatening an accused is criminal intimidation (BNS 351). The victim's identity must be protected (BNS 72) and such trials are held in camera (old CrPC 327; BNSS equivalent — verify)."
+        },
+        {
+          "label": "Fix",
+          "text": "Simran files an FIR; the case is tried under BNS §69 (sexual intercourse by deceitful means such as a false promise of marriage); Sidharth wins on the evidence of the engagement the same morning. Never show Simran's face or full name in courtroom or media scenes.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BNS 69, 64, 72, 351; BNSS 173."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 4,
+      "title": "Police conduct (Rathi and Tejpal)",
+      "tag": "Compliance",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Rathi threatens Parveen with a night in the lock-up for talking back, tells Sumit \"do maroonga, tera baap bhi bolega\", and threatens Jeevan in Sidharth's chambers.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Detaining a witness without cause and threatening violence in custody are illegal (custodial safeguards in *D.K. Basu v. State of W.B.*, 1997). Played as comedy, this normalises custodial abuse."
+        },
+        {
+          "label": "Fix",
+          "text": "Keep Rathi's Haryanvi bluster but make it bark without bite: threats become sarcasm; one moment where Sidharth stops him (\"Rathiji, yeh witness hai, mulzim nahin\") turns it into character.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BNSS 180 (examination of witnesses) and the BNSS arrest safeguards (verify sections); D.K. Basu guidelines."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 5,
+      "title": "Media scenes and the victim's identity",
+      "tag": "High risk",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Reporters name \"Mrs. Alka Chawla\" while the post-mortem calls it rape and murder; Arjun tells cameras \"Main jaanta hoon Ashish begunah hai\"; Sidharth's case is discussed openly.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Publishing the name or identifying details of a victim of rape is an offence (BNS 72; the Supreme Court in *Nipun Saxena v. Union of India*, 2018, extended the protection to deceased victims, as I recall the judgment — verify). Counsel publicly vouching for a client's innocence on a pending case sits badly with the Bar Council's conduct rules. A heavy \"media trial\" layer must also avoid prejudging the case."
+        },
+        {
+          "label": "Fix",
+          "text": "Reporters say \"ek mahila ki hatya\" and \"ek businessman giraftar\"; the rape allegation is never broadcast with her name. Arjun answers the press with \"Adalat faisla karegi\" — wit, not a guarantee. The media-trial montage can be the antagonist: it shows how coverage pressures the court.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BNS 72; Bar Council of India Rules, Part VI; Contempt of Courts Act 1971 (prejudicing a pending trial)."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 6,
+      "title": "Ashish in the witness box",
+      "tag": "Accuracy",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "At the first full hearing Arjun puts Ashish in the witness box, examines him, and Sidharth cross-examines.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "An accused is not an ordinary witness. He gives an unsworn statement when the judge questions him (BNSS 351). He may testify on oath only on his own written request, and then faces cross-examination (old CrPC 315; BNSS 353 — verify). It also happens after the prosecution evidence, not at the start."
+        },
+        {
+          "label": "Fix",
+          "text": "Move this to the defence stage and make it a risky tactical choice: Arjun warns Ashish that testifying exposes him to cross-examination; Ashish insists. That raises the stakes for the Jeevan Nagre ambush.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BNSS 351; old CrPC 315 equivalent."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 7,
+      "title": "Character evidence and the Roshan Bajaj testimony",
+      "tag": "Accuracy",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Sidharth calls Roshan Bajaj to show Ashish slaps staff \"so the court knows what kind of man he is\"; the judge overrules Arjun's objection. Later Sidharth questions Sapna about Ashish beating her.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "In a criminal trial the accused's bad character is generally irrelevant unless he first puts his good character in issue (Evidence Act s.54, carried into the BSA). Arjun's objection should be **sustained**. Similarly, evidence of the victim's character or sexual history is barred on the question of consent (BSA 48, old s.53A)."
+        },
+        {
+          "label": "Fix",
+          "text": "Let the judge sustain Arjun's objection — it shows Arjun's skill. Sidharth can bring in abuse only if it is relevant to motive (for example, Ashish wanting Sapna dead), which actually sharpens the Jeevan Nagre reveal.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BSA character provisions (old ss.53A, 54); BSA 48."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 8,
+      "title": "Surprise witness Jeevan Nagre and the photographs",
+      "tag": "Accuracy",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Rathi brings a contract killer to Sidharth's chambers the night before; Sidharth calls him first thing next morning and hands up photographs and negatives the defence has never seen.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Documents the prosecution relies on must be supplied to the accused (BNSS 230); a new witness and new documents need the court's leave and a fair chance for the defence to respond (power to summon material witnesses, BNSS 348). In 2026 the photos would be digital, needing a BSA 63 certificate. Jeevan's testimony also exposes Ashish to a separate offence: soliciting a murder."
+        },
+        {
+          "label": "Fix",
+          "text": "Sidharth files an application to examine an additional witness; Arjun objects; the judge allows it with an adjournment — a natural episode cliffhanger. The photos come from Nandu's phone with a certificate.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BNSS 230, 348; BSA 63; BNS 61 (criminal conspiracy) and abetment of murder (old IPC 115; BNS equivalent — verify)."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 9,
+      "title": "Nadeem: the red-bike stalker",
+      "tag": "Accuracy",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Parveen pays Nadeem ₹10,000 to follow Alka for days and photograph her with another man; police chase Nadeem; he admits he made the anonymous call.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Repeatedly following a woman and monitoring her is stalking (BNS 78); photographing a private act would be voyeurism (BNS 77); Parveen, who hired him, is an abettor. These are not just colour — they give Arjun leverage to break both witnesses. The \"mysterious man\" who sits in court and leaves with Parveen is never explained."
+        },
+        {
+          "label": "Fix",
+          "text": "Arjun uses the stalking exposure in cross-examination (\"Aap jaante hain yeh khud ek apraadh hai?\") to get the truth. Resolve the mysterious man (for example, Parveen's moneylender) or cut him.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BNS 77, 78; abetment BNS 45, 49."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 10,
+      "title": "Arjun's own investigation at the guesthouse",
+      "tag": "High risk",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Rathi lets Arjun into the sealed crime scene; behind the house Arjun finds headlight glass, pockets it, tells Rathi \"Nahin\" when asked if he found anything, and later matches it to Sapna's car himself.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Removing an article from a crime scene and concealing it is causing disappearance of evidence (BNS 238) and destroys the chain of custody. A defence lawyer's proper route is to request access through the court or investigating officer and to seek further investigation (old CrPC 173(8), now BNSS 193(9)) or summon the person under the court's power to proceed against others (old CrPC 319; BNSS equivalent — verify)."
+        },
+        {
+          "label": "Fix",
+          "text": "Keep the moment — it's the best visual clue in the script — but make it **cost him**: because Arjun pocketed it, the glass is inadmissible or weak later. That becomes the reason he \"can't prove it\" in the climax (see Section 4).",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BNS 238; BNSS 193(9)."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 11,
+      "title": "Arjun sabotages his own client",
+      "tag": "High risk",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Believing Sapna's abuse story, Arjun secretly sends Ashish's award knife set to Sidharth, stops defending, and lets his client be convicted of a murder he knows Ashish didn't commit. Sidharth says \"Mujhe maloom hai voh set mere paas kaise pahuncha\" and uses it anyway.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "This is the gravest problem in the script. A defence advocate must fearlessly protect his client's interests; knowingly helping convict him is professional misconduct of the highest order (Advocates Act s.35; Bar Council of India Rules, Part VI, Chapter II), and supplying evidence he knows points to the wrong person invites liability for false evidence (BNS 229 and related provisions). A Public Prosecutor is an officer of the court whose duty is a fair trial, not a conviction at any cost; knowingly using it is equally serious."
+        },
+        {
+          "label": "Fix",
+          "text": "Make it the series' moral centre rather than a plot convenience: Arjun's choice leads to a Bar Council complaint (by Ashish after the truth emerges), and Sidharth's knowledge strains the friendship. The ending then earns \"Nobody is above the law\" — including the two heroes.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "Advocates Act 1961 s.35; BCI Rules Part VI; BNS 229."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 12,
+      "title": "Ashish's suicide attempt",
+      "tag": "Compliance",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "After conviction Ashish slashes his wrist and is in the ICU; Arjun mocks him as a coward.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Attempt to suicide is no longer a general offence under the BNS (old IPC 309 was not carried over), and the Mental Healthcare Act 2017 (s.115) presumes severe stress. Platforms and broadcasters expect responsible depiction: no method detail, no glamorising."
+        },
+        {
+          "label": "Fix",
+          "text": "Show only the hospital aftermath; drop the \"coward\" taunt; add a mental-health helpline card at the end of the episode.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "Mental Healthcare Act 2017 s.115; platform content policies."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 13,
+      "title": "The airport trap and the passport",
+      "tag": "High risk",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Arjun pays a cyclist to file a false \"attempt to murder\" complaint so Rathi detains Sapna at the airport; police later keep her passport.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Procuring a false complaint is giving false information and a false charge (BNS 217, 248), with Arjun as abettor. A minor road incident is not attempt to murder. Police may seize a passport in an investigation but cannot impound it; impounding is for the Passport Authority or a court (*Suresh Nanda v. CBI*, 2008; Passports Act s.10(3))."
+        },
+        {
+          "label": "Fix",
+          "text": "The real-world tool is a **Look Out Circular**: once a fresh FIR is registered against Sapna (on Nadeem's statement plus the new evidence), the investigating officer gets an LOC issued and immigration stops her at the gate. Legal, accurate and just as tense.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BNS 217, 248; Passports Act 1967 s.10(3); MHA Look Out Circular guidelines."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 14,
+      "title": "Dr. Sameer, the foeticide file and the blackmail",
+      "tag": "High risk",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Neelam hands Arjun a patient file; Arjun threatens Dr. Sameer with \"IPC 311 … 5 saal ki saza, 5 lakh jurmana\" unless he cooperates.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Sex-selective abortion falls under the PCPNDT Act 1994 (and the MTP Act and BNS 88–89 on causing miscarriage); the penalties quoted are invented. Neelam handing over patient records breaches medical confidentiality; the lawful route is a complaint to the PCPNDT Appropriate Authority. Arjun's threat is criminal intimidation or extortion (BNS 351, 308)."
+        },
+        {
+          "label": "Fix",
+          "text": "Neelam files a complaint with the Appropriate Authority; facing prosecution, Sameer seeks a **pardon and turns approver** against Sapna (old CrPC 306; BNSS equivalent — verify). That gives the final trial its star witness legally.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "PCPNDT Act 1994; MTP Act 1971; BNS 88–89, 308, 351."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 15,
+      "title": "Sapna's liability",
+      "tag": "Accuracy",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "Sapna says she meant to kill Ashish but killed Alka by mistake; she lies on oath about the chemist and the staircase; she planned with Dr. Sameer.",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Killing the wrong person is still murder: intention transfers to the actual victim (BNS 102, old IPC 301; punishable under BNS 103). Her false testimony is perjury (BNS 229), and planning with Sameer is criminal conspiracy (BNS 61)."
+        },
+        {
+          "label": "Fix",
+          "text": "Sidharth's closing in the new trial can use this crisply: \"Irada Ashish ka tha, maut Alka ki hui — kanoon ki nazar mein yeh phir bhi hatya hai.\"",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BNS 61, 102, 103, 229."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "card",
+      "number": 16,
+      "title": "The ending: freeing Ashish and convicting Sapna",
+      "tag": "High risk",
+      "rows": [
+        {
+          "label": "In the script",
+          "text": "\"Arjun ne Alka murder case mein reappeal kar di hai\"; in one hearing the court frees Ashish and punishes Sapna (scene unwritten).",
+          "style": "before"
+        },
+        {
+          "label": "Legal issue",
+          "text": "Two separate proceedings are needed: Ashish's **appeal** against conviction in the Delhi High Court with additional evidence (BNSS 415, 432), and a **new FIR and trial** against Sapna (and Sameer). Ashish is also not blameless: he tried to hire a contract killer to murder his wife."
+        },
+        {
+          "label": "Fix",
+          "text": "Final arc: High Court acquits Ashish of Alka's murder, but he is charged for soliciting Sapna's murder; Sapna is tried with Sameer as approver; Arjun faces the Bar Council. Everyone answers to the law — the message lands honestly.",
+          "style": "after"
+        },
+        {
+          "label": "Law",
+          "text": "BNSS 173, 415, 432; BNS 61, 103; abetment of murder (verify BNS section)."
+        }
+      ],
+      "decision": [
+        "Accept",
+        "Discuss",
+        "Reject"
+      ],
+      "notes": false
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 4",
+      "title": "The climax: privilege, properly analysed"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Advocate–client privilege (BSA 132)** protects communications made to an advocate by or on behalf of **his client** in the course of his engagement. It does not protect communications in furtherance of an illegal purpose, or facts the advocate observes showing a crime committed since his engagement."
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "**Ashish's confession to Arjun** (that he approached Jeevan to kill Sapna) is privileged. Arjun's line \"Main chah kar bhi kisi ko nahin bata sakta\" is correct as written.",
+        "**Sapna's confession** is not privileged: she is not Arjun's client, and she is a prosecution witness. Nothing in law stops Arjun going to the police. Worse for the original plot: as Ashish's counsel, Arjun's duty **requires** him to use the truth to free his client."
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Option",
+        "Legal soundness",
+        "Drama",
+        "My advice"
+      ],
+      "widths": [
+        0.24,
+        0.3,
+        0.22,
+        0.24
+      ],
+      "rows": [
+        [
+          "A — Sapna becomes a co-client",
+          "Weak. Representing the accused and a prosecution witness adverse to him is a direct conflict of interest; Arjun would have to withdraw from Ashish's case",
+          "Keeps the original bind",
+          "Not recommended"
+        ],
+        [
+          "B — He knows but can't prove it",
+          "Sound. No privilege applies; the obstacle is evidence: Sapna's confession was unrecorded, and the headlight glass is tainted because Arjun pocketed it (card 10)",
+          "Stronger: his own misconduct is what traps him",
+          "**Recommended**"
+        ]
+      ],
+      "zebra": true
+    },
+    {
+      "type": "callout",
+      "text": "**Recommended climax:** Arjun learns the truth but every piece of proof is legally compromised — some by his own hand. He must win the lawful way: Nadeem's evidence, an FIR, a Look Out Circular, and Dr. Sameer turning approver. The cost is a Bar Council complaint against him. This keeps Sunil's \"stage beyond suspense\" and makes the title line true."
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 5",
+      "title": "Content, rights and platform compliance"
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Item",
+        "Issue",
+        "Action"
+      ],
+      "widths": [
+        0.22,
+        0.43,
+        0.35
+      ],
+      "rows": [
+        [
+          "Real institutions",
+          "Dr. Sameer's illegal abortion and Neelam's work are set at Apollo Hospital; ICU at Safdarjung; PVR Saket as an alibi; Times of India front page. Linking real names to crimes invites defamation claims",
+          "Use fictional hospitals and brands; keep Delhi locations generic"
+        ],
+        [
+          "Film dialogue and stars",
+          "Sidharth's Veeru imitation quotes *Sholay* (\"chun chun ke maroonga\"); Arjun imitates Amitabh Bachchan; *Kaho Naa Pyaar Hai* reference",
+          "Remove (approved change 8–9); avoid quoting copyrighted film dialogue; personality rights protect star voices"
+        ],
+        [
+          "Tobacco",
+          "Arjun chain-smokes in his car",
+          "Cut the cigarettes, or comply with the COTPA rules for online curated content (from 1 Sep 2023): 30-second health spots and a static \"Tobacco causes cancer\" warning whenever shown"
+        ],
+        [
+          "Alcohol and drugs",
+          "Club drinking; charas trade",
+          "No statutory warning for alcohol; avoid glamorising; add a standard disclaimer"
+        ],
+        [
+          "Sexual violence themes",
+          "Rape allegations, consent, the Simran case",
+          "No victim identification; no explicit depiction; rating U/A 16+ or A"
+        ],
+        [
+          "AI content",
+          "Fully AI-generated visuals and voices",
+          "Declare and label as synthetic on every upload (IT Rules amendment, in force 20 Feb 2026)"
+        ],
+        [
+          "Ratings",
+          "If released on an OTT platform, it self-classifies (U/A 13+, U/A 16+, A) under the IT Rules 2021 Code of Ethics; on YouTube, platform policies and age-gating apply",
+          "Decide target platform and rating before rewriting Act 2"
+        ],
+        [
+          "Disclaimer",
+          "Courtroom fiction about police, prosecutors and judges",
+          "Opening card: fictional characters and events; no resemblance intended; not legal advice"
+        ],
+        [
+          "Copyright in AI output",
+          "The Copyright Act s.2(d)(vi) names \"the person who causes the work to be created\" as author of computer-generated works; how this applies to generative AI is unsettled",
+          "Keep human authorship visible (Sunil's script, direction, edit); written agreement on ownership of AI assets"
+        ]
+      ],
+      "zebra": true
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 6",
+      "title": "Section reference (old → new)",
+      "intro": "Verified against published IPC/BNS and CrPC/BNSS tables on 12 Oct 2026, except rows marked \"verify\", which an enrolled advocate must confirm against the bare acts."
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Subject",
+        "Old law",
+        "New law"
+      ],
+      "widths": [
+        0.44,
+        0.26,
+        0.3
+      ],
+      "rows": [
+        [
+          "Murder",
+          "IPC 302",
+          "BNS 103"
+        ],
+        [
+          "Death of a person other than the one intended",
+          "IPC 301",
+          "BNS 102"
+        ],
+        [
+          "Rape (definition / punishment)",
+          "IPC 375 / 376",
+          "BNS 63 / 64"
+        ],
+        [
+          "Sex by deceitful means (false promise of marriage)",
+          "—",
+          "BNS 69 (new)"
+        ],
+        [
+          "Consent under fear or misconception",
+          "IPC 90",
+          "BNS 28 (verify)"
+        ],
+        [
+          "Identity of victim of sexual offence",
+          "IPC 228A",
+          "BNS 72"
+        ],
+        [
+          "Voyeurism / stalking",
+          "IPC 354C / 354D",
+          "BNS 77 / 78"
+        ],
+        [
+          "Criminal conspiracy",
+          "IPC 120B",
+          "BNS 61"
+        ],
+        [
+          "Abetment (definition / punishment)",
+          "IPC 107 / 109",
+          "BNS 45 / 49"
+        ],
+        [
+          "False information to a public servant",
+          "IPC 182",
+          "BNS 217"
+        ],
+        [
+          "False evidence (punishment)",
+          "IPC 193",
+          "BNS 229"
+        ],
+        [
+          "Causing disappearance of evidence",
+          "IPC 201",
+          "BNS 238"
+        ],
+        [
+          "False charge of an offence",
+          "IPC 211",
+          "BNS 248"
+        ],
+        [
+          "Extortion / criminal intimidation",
+          "IPC 384 / 506",
+          "BNS 308 / 351"
+        ],
+        [
+          "Causing miscarriage",
+          "IPC 312",
+          "BNS 88"
+        ],
+        [
+          "Attempt to suicide",
+          "IPC 309",
+          "Not retained"
+        ],
+        [
+          "FIR / remand / chargesheet",
+          "CrPC 154 / 167 / 173",
+          "BNSS 173 / 187 / 193"
+        ],
+        [
+          "Further investigation",
+          "CrPC 173(8)",
+          "BNSS 193(9)"
+        ],
+        [
+          "Supply of documents to accused",
+          "CrPC 207",
+          "BNSS 230"
+        ],
+        [
+          "Committal / framing of charge",
+          "CrPC 209 / 228",
+          "BNSS 232 / 251"
+        ],
+        [
+          "Summoning a material witness",
+          "CrPC 311",
+          "BNSS 348"
+        ],
+        [
+          "Examination of accused",
+          "CrPC 313",
+          "BNSS 351"
+        ],
+        [
+          "Bail (Sessions / High Court)",
+          "CrPC 439",
+          "BNSS 483"
+        ],
+        [
+          "Appeal / additional evidence in appeal",
+          "CrPC 374 / 391",
+          "BNSS 415 / 432"
+        ],
+        [
+          "Advocate–client privilege",
+          "Evidence Act 126",
+          "BSA 132"
+        ],
+        [
+          "Marital communications",
+          "Evidence Act 122",
+          "BSA 128"
+        ],
+        [
+          "Character / sexual history in sexual offences",
+          "Evidence Act 53A",
+          "BSA 48"
+        ],
+        [
+          "Electronic records certificate",
+          "Evidence Act 65B",
+          "BSA 63"
+        ],
+        [
+          "Accused as competent witness; pardon to accomplice; proceeding against others",
+          "CrPC 315; 306; 319",
+          "BNSS equivalents — verify"
+        ]
+      ],
+      "zebra": true
+    },
+    {
+      "type": "section",
+      "eyebrow": "Section 7",
+      "title": "Next steps"
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Action",
+        "Owner",
+        "When"
+      ],
+      "widths": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "rows": [
+        [
+          "Accept / discuss / reject each card in Section 3 with Sunil",
+          "Abhishek, Sunil",
+          "Before the rewrite"
+        ],
+        [
+          "Confirm the climax approach (Option B recommended)",
+          "Sunil",
+          "Before the episode breakdown"
+        ],
+        [
+          "Brief an enrolled criminal-law advocate to vet the rewritten courtroom dialogue and the \"verify\" rows",
+          "Abhishek",
+          "After episode 1 draft"
+        ],
+        [
+          "Media/IP lawyer review: chain of title, AI asset ownership, disclaimers, real-name clearance",
+          "Abhishek",
+          "Before any public release"
+        ],
+        [
+          "Decide platform and rating (drives COTPA, IT Rules and content limits)",
+          "Sunil, Abhishek",
+          "Before rewriting Act 2"
+        ]
+      ]
+    },
+    {
+      "type": "sources",
+      "text": "Sources consulted 12 Oct 2026: LiveLaw explainer on BNS 69; Supreme Court Observer on BSA 132 (2025); Vakeel360 IPC→BNS and CrPC→BNSS converters; LawSikho conversion table; Prashant Kanha (BNS 102); Mondaq/Saikrishna & Associates on COTPA OTT rules (2023); Bar & Bench on victim-identity directions. Case names cited from general legal knowledge; confirm citations before reliance. This is general legal information produced by an AI persona, not a legal opinion from an enrolled advocate."
+    }
+  ]
+}
