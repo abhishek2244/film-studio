@@ -7,6 +7,7 @@ A dated summary of each working session with Claude. Newest first.
 - Initialised the project as a Git repository on `main`, with repository-local identity **Abhishek Singh <vamp2244@gmail.com>**.
 - Configured `origin` as `git@github.com:abhishek2244/film-studio.git`; committed and pushed the full project to `main` (initial commit `ffc853f`).
 - Pre-commit checks found no files over 50 MB or high-confidence credential patterns. No passwords or API keys are stored in the project.
+- **Home-PC handoff:** clone the repository, set the same repository-local identity, and read `AGENTS.md` plus this log before continuing. At handoff, `main` is clean and fully synced with `origin/main`.
 
 ## 2026-10-23 — Zero-cost tool stack
 
